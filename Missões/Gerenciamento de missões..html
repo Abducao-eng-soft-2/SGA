@@ -1,0 +1,277 @@
+<!DOCTYPE html><html class="dark" lang="pt-BR"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0f131d;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#c3f5ff", "surface-container-low": "#171c25", "surface": "#0f131d", "error": "#ffb4ab", "primary-container": "#00e5ff", "on-primary-container": "#00626e", "on-secondary": "#002e6b", "surface-container": "#1b2029", "surface-container-high": "#262a34", "on-tertiary-fixed-variant": "#004c69", "error-container": "#93000a", "on-secondary-fixed": "#001a43", "on-tertiary-container": "#006083", "on-tertiary-fixed": "#001e2c", "on-background": "#dfe2f0", "inverse-primary": "#006875", "primary-fixed-dim": "#00daf3", "on-primary-fixed": "#001f24", "secondary-fixed": "#d8e2ff", "outline-variant": "#3b494c", "on-primary-fixed-variant": "#004f58", "tertiary-fixed-dim": "#7bd0ff", "inverse-on-surface": "#2c303b", "primary-fixed": "#9cf0ff", "surface-bright": "#353944", "tertiary-fixed": "#c4e7ff", "surface-container-lowest": "#0a0e17", "on-secondary-container": "#00275e", "on-secondary-fixed-variant": "#004397", "surface-tint": "#00daf3", "on-error-container": "#ffdad6", "tertiary": "#dbf0ff", "background": "#0f131d", "surface-variant": "#31353f", "on-error": "#690005", "secondary": "#aec6ff", "on-primary": "#00363d", "secondary-container": "#508eff", "secondary-fixed-dim": "#aec6ff", "on-surface-variant": "#bac9cc", "inverse-surface": "#dfe2f0", "on-surface": "#dfe2f0", "surface-dim": "#0f131d", "outline": "#849396", "surface-container-highest": "#31353f", "on-tertiary": "#00354a", "tertiary-container": "#99d9ff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2rem", "margin-desktop": "2.5rem", "space-2xl": "3rem", "gutter": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "space-xs": "0.25rem" }, "fontFamily": { "body-lg": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Inter"], "headline-lg": ["Inter"], "telemetry-sm": ["JetBrains Mono"], "code-id": ["JetBrains Mono"], "classification-tag": ["JetBrains Mono"], "display-hero": ["Inter"], "display-hero-mobile": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "telemetry-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }], "code-id": ["13px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }], "classification-tag": ["10px", { "lineHeight": "12px", "letterSpacing": "0.12em", "fontWeight": "700" }], "display-hero": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-40 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_20px_rgba(0,0,0,0.4)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-sm min-w-0"><button aria-label="Abrir Menu de Módulos" class="w-11 h-11 flex items-center justify-center rounded text-primary-container hover:bg-surface-container-high/60 transition-colors" onclick="const d=document.getElementById('mobile-drawer'); d.classList.toggle('-translate-x-full');"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex items-center gap-space-xs min-w-0"><img alt="ABUZ.AI GSA Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKqzfprUrXAppUnTOwnHCq_NliRbbFtTlZSjd1q5S1zOG-hb-3QWBPKh7J17JxD631OsyknXCOanMoaNj0j8fjNcklp_j-6CqZtJ3NdecCP6NH7CcpLx_pNAr022spLPMhWUUMw2zqPPuZeOconb0p9wPpIPA4HplJvsS2JJK6-w7zlwCfDqJGXbDolA5HhY7jrLh5qvYM4Bz_gdN34twBDHJ8931mCM78GCGmzhQy"><div class="flex flex-col truncate"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-body-md text-on-surface font-semibold tracking-wider">ABUZ.AI</span><span class="font-telemetry-sm text-telemetry-sm text-primary-container font-bold">GSA</span></div><span class="font-classification-tag text-classification-tag text-on-surface-variant truncate">Missoes</span></div></div></div><div class="flex items-center gap-space-sm shrink-0"><div class="hidden xs:inline-flex items-center px-space-xs py-0.5 rounded bg-surface-container-high/60 text-primary-container font-classification-tag text-classification-tag border border-primary-container/20 tracking-wider">DISCOVERY</div><div class="flex items-center gap-space-xs pl-space-xs"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAykL4SqccH--pxQyvKPri9AW9Ep_CSSlLrP5VwcuTRFie30IsEu3zJCFan5zHUDF_D0xMp8P7nvf_I7U_7bZdcAVG3xxlJeeb8lg2WwYvtpPF_9R-Rdntlnr6f4BqkCz1ZFdKjUlQlUn4tlIN_rng-kg25T4X0Sxem4EMrFVyiZZav6hPsgxLYoFLY4N-VKOKoo5vze33ETHb8CnV3Sw4LempwhGMOdE-zwTDCadRs"><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-primary-container rounded-full ring-2 ring-surface-container-lowest animate-pulse"></span></div></div></div></div><div class="w-full py-0.5 px-gutter bg-surface-container-lowest/90 flex items-center justify-between text-on-surface-variant"><span class="font-classification-tag text-classification-tag text-primary/70 tracking-widest">[DADOS DEMONSTRATIVOS - DISCOVERY]</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant/60">SYS-ID: GSA-982</span></div></header><div class="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] bg-surface-container-low/95 backdrop-blur-2xl shadow-[0_0_30px_rgba(0,229,255,0.15)] -translate-x-full transition-transform duration-300 ease-in-out flex flex-col pt-safe pb-safe" id="mobile-drawer"><div class="p-space-md flex items-center justify-between bg-surface-container/60"><div class="flex items-center gap-space-sm"><img alt="ABUZ.AI GSA Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKqzfprUrXAppUnTOwnHCq_NliRbbFtTlZSjd1q5S1zOG-hb-3QWBPKh7J17JxD631OsyknXCOanMoaNj0j8fjNcklp_j-6CqZtJ3NdecCP6NH7CcpLx_pNAr022spLPMhWUUMw2zqPPuZeOconb0p9wPpIPA4HplJvsS2JJK6-w7zlwCfDqJGXbDolA5HhY7jrLh5qvYM4Bz_gdN34twBDHJ8931mCM78GCGmzhQy"><span class="font-headline-sm text-body-md font-bold text-on-surface tracking-wider">TERMINAL GSA</span></div><button aria-label="Fechar Menu" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="px-space-md py-space-sm bg-surface-container-lowest/80"><div class="font-classification-tag text-classification-tag text-primary-container tracking-wider">STATUS: COMANDANTE ONLINE</div><div class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">NÍVEL 05 • DISCOVERY CLASSIFIED</div></div><div class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-0.5"><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="dashboard" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">dashboard</span><span class="font-body-md text-body-md">Dashboard</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="missoes" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">radar</span><span class="font-body-md text-body-md">Missões</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="solicitacoes-de-missao" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">assignment_late</span><span class="font-body-md text-body-md">Solicitações de Missão</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="solicitacoes-de-cancelamento" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">cancel_presentation</span><span class="font-body-md text-body-md">Solicitações de Cancelamento</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="equipes" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">groups</span><span class="font-body-md text-body-md">Equipes</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="naves" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">rocket</span><span class="font-body-md text-body-md">Naves</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="autorizacoes" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">verified_user</span><span class="font-body-md text-body-md">Autorizações</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="historico" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">history</span><span class="font-body-md text-body-md">Histórico</span></a><a class="flex items-center gap-space-md px-space-md h-12 rounded text-on-surface hover:bg-surface-container-high/60 transition-colors" data-path="configuracoes" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')"><span class="material-symbols-outlined text-primary-container text-[20px]">settings</span><span class="font-body-md text-body-md">Configurações</span></a></div><div class="p-space-md bg-surface-container-lowest/90 font-telemetry-sm text-telemetry-sm text-on-surface-variant/80"><p class="text-center font-classification-tag text-classification-tag text-primary/80">[DADOS DEMONSTRATIVOS - DISCOVERY]</p></div></div><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface px-gutter"><div class="flex flex-col w-full space-y-space-md">
+<!-- Discovery Banner Callout -->
+<div class="rounded-xl p-space-sm bg-surface-container-low flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[18px] animate-pulse">biotech</span>
+<span class="font-classification-tag text-classification-tag text-primary-container tracking-wider uppercase">[DADOS DEMONSTRATIVOS - EXEMPLO DE DISCOVERY]</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">SEC-09</span>
+</div>
+<!-- Primary CTA & Action Zone -->
+<div class="flex flex-col gap-space-sm">
+<button class="w-full h-12 bg-primary-container text-on-primary-container font-headline-sm text-body-md font-semibold rounded-xl flex items-center justify-center gap-space-xs shadow-[0_0_16px_rgba(0,229,255,0.35)] active:scale-[0.98] transition-all" onclick="openDiscoveryDrawer('MIS-8021', 'Amostra Genética Humana (Grupo Sanguíneo Raro)', 'Em Andamento', 'NV-Titan IX', 'Esquadrão Zeta-4', 'Aprovada - Alto Escalão')">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>+ Registrar Nova Missão</span>
+</button>
+<!-- Search Input HUD -->
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-3 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-11 pl-10 pr-10 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-0 focus:shadow-[0_0_10px_rgba(0,229,255,0.25)] transition-shadow" id="mission-search" placeholder="Buscar por ID (ex: MIS-8021) ou alvo..." type="text">
+<button class="absolute right-3 top-3 text-on-surface-variant hover:text-primary-container transition-colors" onclick="document.getElementById('mission-search').value=''">
+<span class="material-symbols-outlined text-[18px]">backspace</span>
+</button>
+</div>
+<!-- Filter Pills (Scrollable HUD) -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 scrollbar-none">
+<button class="filter-pill active px-3 py-1.5 rounded-full bg-primary-container text-on-primary-container font-telemetry-sm text-telemetry-sm uppercase font-bold shrink-0 transition-all">Todos (13)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-primary-container font-telemetry-sm text-telemetry-sm uppercase font-bold shrink-0 transition-all">Em Andamento (5)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-amber-400 font-telemetry-sm text-telemetry-sm uppercase font-bold shrink-0 transition-all">Aguardando (3)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-emerald-400 font-telemetry-sm text-telemetry-sm uppercase font-bold shrink-0 transition-all">Concluída (3)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-rose-400 font-telemetry-sm text-telemetry-sm uppercase font-bold shrink-0 transition-all">Cancelada (1)</button>
+</div>
+</div>
+<!-- Live Mission Registry Cards -->
+<div class="flex flex-col space-y-space-md"><!-- Banner Informativo de Ratificação -->
+<div class="rounded-xl p-space-sm bg-surface-container-high/60 border border-primary-container/20 flex items-center justify-between shadow-sm"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-emerald-400 text-[18px]">verified</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold">Missão #MIS-8025 Concluída com Sucesso • 5/5 Frascos Criogênicos transferidos para o Laboratório Central.</span></div><span class="font-classification-tag text-classification-tag text-emerald-400 font-bold uppercase shrink-0">CONCLUÍDA</span></div>
+
+<!-- Card Novo: MIS-8025 -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-md flex flex-col space-y-space-sm relative overflow-hidden group border border-primary-container/30"><div class="flex items-start justify-between gap-space-xs"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-code-id text-code-id text-emerald-400 font-bold">#MIS-8025</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold">CONCLUÍDA COM SUCESSO</span></div><h2 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Incursão e Reconhecimento Furtivo</h2><span class="font-body-sm text-body-sm text-emerald-400">Descarga Finalizada • 5/5 Frascos Criogênicos no Lab Central (Quarentena Épsilon)</span></div><div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest shadow-[0_0_12px_rgba(0,229,255,0.2)] border border-emerald-400/40"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span class="font-classification-tag text-classification-tag text-emerald-400 uppercase font-bold">Concluída</span></div></div><div class="grid grid-cols-2 gap-space-xs"><div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs"><img class="w-10 h-10 rounded-lg object-cover" data-alt="NV-07 Ghost-Wing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIOVda9Mwjm-iKxZqryALg2QHGdY89BxVVpoDYeWfGFrOpz3w4TV-A05ClccFskxIXLw94rHR6hl8Bl0yFmSuD1tNg_1Ra-ENr5ezZTM6g7gB18725TtRakc7LoTr0lgAOr4GhUjY6WDe-dEOrfwOjVOZ-8A01OLNch0_pQPd0s-yRsIJB3TArImCL5aoX_u35YmmLXttkuI34J6nLKAymWi1fGlKyDUv43OMtlIIV"><div class="flex flex-col min-w-0"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Nave</span><span class="font-code-id text-code-id text-on-surface font-semibold truncate">NV-07 Ghost-Wing</span><span class="font-telemetry-sm text-telemetry-sm text-secondary-fixed truncate">Acoplada • Baia 07</span></div></div><div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs"><img class="w-10 h-10 rounded-lg object-cover" data-alt="Esq. Ômega-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAucb-8EZcWptMnAUGlE7WGHp27WiHTh-PXkEBU-A-Ix084uucL529VsiSMzDvAOGVJDtwzwzfzxE0fidIUSuR120q_q0ctvwLo9K0QKwV-snEC-RL_WSaNdDG3H8qo0ndBhXpSJOuIGKKJAOPvTD32OrlO7dbB1enGEd2ZVmNVYrLLIo7OF9diDJzq3J2ssS71UQlW8eufTXv8monCPhhZFqw9gIFVZCFk8SxH7tc"><div class="flex flex-col min-w-0"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Equipe</span><span class="font-code-id text-code-id text-on-surface font-semibold truncate">Esq. Ômega-1</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 truncate">Missão Cumprida (+12.5k CR)</span></div></div></div><div class="rounded-lg bg-surface-container-lowest p-space-xs flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-emerald-400">task_alt</span><span class="text-emerald-400 font-bold">Duração: 00:24:18 • Furtividade: 100%</span></div><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-emerald-400">ac_unit</span><span class="text-primary-container font-bold">5 Frascos Entregues (170K)</span></div></div><div class="grid grid-cols-2 gap-space-xs pt-1"><button class="h-10 rounded-lg bg-surface-container-high text-on-surface hover:text-primary-container hover:bg-surface-bright flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="openDiscoveryDrawer('MIS-8025', 'Incursão e Reconhecimento Furtivo', 'Concluída', 'NV-07 Ghost-Wing', 'Esquadrão Ômega-1', 'Aprovada - Almirante Vorak')"><span class="material-symbols-outlined text-[18px]">description</span><span>Ver Relatório Final</span></button><button class="h-10 rounded-lg bg-emerald-400/20 text-emerald-400 border border-emerald-400/40 hover:bg-emerald-400 hover:text-on-surface transition-all flex items-center justify-center gap-1 font-body-sm text-body-sm font-bold" onclick="showHUDToast('Recibo #TX-8025-LAB validado com o Laboratório Central.');"><span class="material-symbols-outlined text-[18px]">inventory</span><span>Recibo Lab (#TX-8025)</span></button></div></div>
+<!-- Card 1: MIS-8021 -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-md flex flex-col space-y-space-sm relative overflow-hidden group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-id text-code-id text-primary-container font-bold">#MIS-8021</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant/70">PRIO-A1</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Amostra Genética Humana</h2>
+<span class="font-body-sm text-body-sm text-primary">Grupo Sanguíneo Raro (Fenótipo Bombay)</span>
+</div>
+<!-- Status Badge: Em Andamento -->
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest shadow-[0_0_12px_rgba(0,229,255,0.2)]">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-classification-tag text-classification-tag text-primary-container uppercase">Em Andamento</span>
+</div>
+</div>
+<!-- Tactical Visual Mini-Grid -->
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs">
+<img class="w-10 h-10 rounded-lg object-cover" data-alt="A dark sci-fi heavy exploration dropship NV-Titan IX docked inside a deep space glass hangar bathed in cool cyan and blue atmospheric lighting, photorealistic conceptual render." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrO-hcjIIyZ4IY9thTdEvhFPC3ll6eg0RPFoFsRPm2h1uupdPHzV320skLfljC4hBtWxZhExReH_eL2RMLVqUJvmdAaFlE9khvUteYAjtCzOlU9526MFLz8_WmxIg2zPwOKywC0KHH6OadBHCtbIX0Qq8fazrS2pFSPpLWZ9rVe6lelDR89vq6KHD-5C3SdhKJs6WHTNrypiOxD8A5yOa2jLk_ylwmkOklEHJzeb_7">
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Nave</span>
+<span class="font-code-id text-code-id text-on-surface font-semibold truncate">NV-Titan IX</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary-fixed truncate">Porte Pesado</span>
+</div>
+</div>
+<div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs">
+<img class="w-10 h-10 rounded-lg object-cover" data-alt="Cosmic exploration operatives of Squadron Zeta-4 wearing sleek tactical exo-suits with illuminated cyan visors in a research spacecraft bridge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWsvfoiutDV6z9lY0tDEGAZM51KiIYN9hEQ27LsqqLEckaGkX3CfqwNiGmrrzL04s7jkaczkQvAtDlENyK6OHuiw_Rk6lc-0MGPKw1rs_rdhZ7dtYE5HwKhsgICR9OBs7cykNFdhF1H6K01itNvlIkG118pta1DcZ89_HwXmJpcvmIBIn7GZql9PSn3I4_aUSHa9vCtE6iVYHHaQ-jMpBlpGo_d2ODIz0IwGe020yh">
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Equipe</span>
+<span class="font-code-id text-code-id text-on-surface font-semibold truncate">Esq. Zeta-4</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary-container truncate">5 Operadores</span>
+</div>
+</div>
+</div>
+<!-- Telemetry Parameters -->
+<div class="rounded-lg bg-surface-container-lowest p-space-xs flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>24/10/3042 - 02:45 UTC</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary-container">verified</span>
+<span class="text-primary font-bold">Aprovada - Alto Escalão</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<button class="h-10 rounded-lg bg-surface-container-high text-on-surface hover:text-primary-container hover:bg-surface-bright flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="openDiscoveryDrawer('MIS-8021', 'Amostra Genética Humana (Grupo Sanguíneo Raro)', 'Em Andamento', 'NV-Titan IX', 'Esquadrão Zeta-4', 'Aprovada - Alto Escalão')">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Ver Detalhes</span>
+</button>
+<button class="h-10 rounded-lg bg-surface-container-high text-primary-container hover:bg-surface-bright flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="triggerTelemetryAlert('MIS-8021')">
+<span class="material-symbols-outlined text-[18px]">track_changes</span>
+<span>Trajetória</span>
+</button>
+</div>
+</div>
+<!-- Card 2: MIS-8019 -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-md flex flex-col space-y-space-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-id text-code-id text-amber-300 font-bold">#MIS-8019</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant/70">PRIO-B2</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Coleta de Flora Noturna</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bioma Subterrâneo • Espécimes Bioluminescentes</span>
+</div>
+<!-- Status Badge: Aguardando Autorização -->
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest">
+<span class="w-2 h-2 rounded-full bg-amber-400"></span>
+<span class="font-classification-tag text-classification-tag text-amber-300 uppercase">Aguardando</span>
+</div>
+</div>
+<!-- Tactical Visual Mini-Grid -->
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs">
+<img class="w-10 h-10 rounded-lg object-cover" data-alt="Medium stealth research spacecraft NV-Specter suspended in a glowing low-orbit night sky of an alien earth, soft metallic textures with neon cyan highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIOVda9Mwjm-iKxZqryALg2QHGdY89BxVVpoDYeWfGFrOpz3w4TV-A05ClccFskxIXLw94rHR6hl8Bl0yFmSuD1tNg_1Ra-ENr5ezZTM6g7gB18725TtRakc7LoTr0lgAOr4GhUjY6WDe-dEOrfwOjVOZ-8A01OLNch0_pQPd0s-yRsIJB3TArImCL5aoX_u35YmmLXttkuI34J6nLKAymWi1fGlKyDUv43OMtlIIV">
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Nave</span>
+<span class="font-code-id text-code-id text-on-surface font-semibold truncate">NV-Specter</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary-fixed truncate">Porte Médio</span>
+</div>
+</div>
+<div class="rounded-lg bg-surface-container p-space-xs flex items-center gap-space-xs">
+<img class="w-10 h-10 rounded-lg object-cover" data-alt="Futuristic science team operatives Omega-1 examining bioluminescent flora in cryogenic specimen pods, sci-fi lab interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAucb-8EZcWptMnAUGlE7WGHp27WiHTh-PXkEBU-A-Ix084uucL529VsiSMzDvAOGVJDtwzwzfzxE0fidIUSuR120q_q0ctvwLo9K0QKwV-snEC-RL_WSaNdDG3H8qo0ndBhXpSJOuIGKKJAOPvTD32OrlO7dbB1enGEd2ZVmNVYrLLIo7OF9diDJzq3J2ssS71UQlW8eufTXv8monCPhhZFqw9gIFVZCFk8SxH7tc">
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant truncate">Equipe</span>
+<span class="font-code-id text-code-id text-on-surface font-semibold truncate">Esq. Ômega-1</span>
+<span class="font-telemetry-sm text-telemetry-sm text-amber-300 truncate">3 Operadores</span>
+</div>
+</div>
+</div>
+<!-- Telemetry Parameters -->
+<div class="rounded-lg bg-surface-container-lowest p-space-xs flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">schedule</span>
+<span>24/10/3042 - 04:15 UTC</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-amber-400">pending_actions</span>
+<span class="text-amber-300 font-bold">Em Análise de Equipe</span>
+</div>
+</div>
+<!-- Secondary Hub Actions -->
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<button class="h-10 rounded-lg bg-surface-container-high text-on-surface hover:text-amber-300 flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="triggerQuickInspect('Equipe Ômega-1: Biólogos Xenobotânicos')">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span>Consultar Equipe</span>
+</button>
+<button class="h-10 rounded-lg bg-surface-container-high text-on-surface hover:text-primary-container flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="triggerQuickInspect('Nave NV-Specter: Blindagem 94%, Propulsor Iônico Operacional')">
+<span class="material-symbols-outlined text-[18px]">rocket</span>
+<span>Consultar Nave</span>
+</button>
+</div>
+</div>
+<!-- Card 3: MIS-8015 -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-md flex flex-col space-y-space-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-id text-code-id text-orange-400 font-bold">#MIS-8015</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant/70">PRIO-C3</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Reconhecimento Atmosférico</h2>
+<span class="font-body-sm text-body-sm text-orange-300">Setor 14-B • Ciclone Ionizante Detectado</span>
+</div>
+<!-- Status Badge: Temporariamente Cancelada -->
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest">
+<span class="w-2 h-2 rounded-full bg-orange-400"></span>
+<span class="font-classification-tag text-classification-tag text-orange-300 uppercase">Temp. Cancelada</span>
+</div>
+</div>
+<!-- Alert Justification Box -->
+<div class="rounded-lg bg-surface-container p-space-sm flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-orange-400 text-[20px] shrink-0 mt-0.5">report_problem</span>
+<div class="flex flex-col">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">Alerta de Aborto Tático:</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Retorno forçado da nave por anomalia climática e tempestade de plasma no ponto de extração terrestre.</p>
+</div>
+</div>
+<!-- Telemetry Parameters -->
+<div class="rounded-lg bg-surface-container-lowest p-space-xs flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-orange-400">sync_problem</span>
+<span class="text-orange-300 font-bold">Autorização: Sob Revisão</span>
+</div>
+<span class="text-on-surface-variant/70">Último Sinal: 01:10 UTC</span>
+</div>
+<!-- Re-evaluation CTA -->
+<button class="w-full h-10 rounded-lg bg-surface-container-high text-on-surface hover:text-orange-300 flex items-center justify-center gap-1 font-body-sm text-body-sm font-semibold transition-all" onclick="openDiscoveryDrawer('MIS-8015', 'Reconhecimento Atmosférico', 'Temporariamente Cancelada', 'NV-Vanguard III', 'Esquadrão Delta-2', 'Sob Revisão Técnica')">
+<span class="material-symbols-outlined text-[18px]">rule_folder</span>
+<span>Avaliar Parecer de Cancelamento</span>
+</button>
+</div>
+</div>
+<!-- Interactive Slide-Over Drawer / Telemetry Modal -->
+<div class="fixed inset-0 z-50 bg-surface-container-lowest/85 backdrop-blur-md justify-end transition-opacity duration-300 flex" id="discovery-drawer"><!-- Backdrop dismiss overlay -->
+<div class="absolute inset-0 bg-surface-container-lowest/85 backdrop-blur-md" onclick="closeDiscoveryDrawer()"></div>
+
+<!-- Tactical Pre-Launch Protocol Sliding Sheet / Modal -->
+<aside class="relative z-10 w-full max-w-[420px] h-full bg-surface-container-low shadow-2xl flex flex-col border-l border-primary-container/20 pt-safe pb-safe overflow-hidden"><!-- Header: Relatório Preliminar Espectrométrico -->
+<div class="p-space-md border-b border-outline-variant/40 bg-surface-container-lowest/90 flex flex-col space-y-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="font-code-id text-code-id text-emerald-400 font-bold">#MIS-8025</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold uppercase tracking-wider">• MISSÃO CONCLUÍDA COM SUCESSO</span></div><button aria-label="Fechar Relatório" class="w-9 h-9 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-primary-container flex items-center justify-center border border-outline-variant/30 hover:border-primary-container/40 transition-colors" onclick="closeDiscoveryDrawer()"><span class="material-symbols-outlined text-[20px]">close</span></button></div><h1 class="font-headline-sm text-headline-sm text-on-surface font-bold pt-1">DESCARGA CRIOGÊNICA FINALIZADA</h1><div class="text-body-sm font-telemetry-sm text-on-surface-variant">Missão #MIS-8025 • Nave <span class="text-primary font-semibold">NV-07 Ghost-Wing</span><br>Status: <span class="text-emerald-400 font-bold">Docagem e Descarga Concluídas</span> • Destino: <span class="text-primary-container font-medium">Laboratório Central GSA</span></div><div class="flex items-center justify-between pt-1"><div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container border border-emerald-400/40 shadow-[0_0_12px_rgba(0,229,255,0.2)]"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span><span class="font-classification-tag text-classification-tag text-emerald-400 uppercase font-bold tracking-wider">MISSÃO CONCLUÍDA (DESCARGA FINALIZADA)</span></div><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold">RECIBO: #TX-8025-LAB</span></div></div>
+
+<!-- Conteúdo com Scroll: Resumo e Detalhamento das 5 Amostras -->
+<div class="flex-1 overflow-y-auto p-space-md space-y-space-md"><div class="rounded-xl bg-surface-container-high/60 border border-emerald-400/40 p-space-md flex flex-col space-y-space-sm shadow-[0_0_20px_rgba(0,229,255,0.15)]"><div class="flex items-center justify-between border-b border-outline-variant/30 pb-1.5"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-400 text-[20px]">verified</span><span class="font-classification-tag text-classification-tag text-emerald-400 tracking-wider uppercase font-bold">BAIA 07 ACOPLADA &amp; PRESSURIZADA COM SUCESSO</span></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold border border-emerald-400/40">SELADA</span></div><div class="grid grid-cols-2 gap-space-xs pt-1"><div class="rounded-lg bg-surface-container p-space-xs flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Grampos Magnéticos</span><span class="font-code-id text-headline-sm text-emerald-400 font-bold">100% FIXADO</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400/90 mt-1">Trava de Ancoragem Segura</span></div><div class="rounded-lg bg-surface-container p-space-xs flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Selo Estanqueidade</span><div class="flex items-baseline gap-1"><span class="font-code-id text-headline-sm text-primary-container font-bold">ATIVO</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">(1.0 ATM)</span></div><span class="font-telemetry-sm text-telemetry-sm text-primary mt-1">Quarentena Homologada</span></div></div></div><div class="rounded-xl bg-surface-container-lowest p-space-md border border-outline-variant/30 flex flex-col space-y-space-xs shadow-sm"><div class="flex items-center justify-between pb-1 border-b border-outline-variant/20"><span class="font-classification-tag text-classification-tag text-primary-container tracking-wider uppercase font-bold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">science</span> TRANSFERÊNCIA CRIOGÊNICA: LAB CENTRAL GSA</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold">5/5 ENTREGUES</span></div><div class="p-space-xs rounded-lg bg-surface-container/40 border border-primary-container/20 flex items-center justify-between font-telemetry-sm text-telemetry-sm mb-1"><span class="text-on-surface-variant">Destino:</span><span class="text-primary font-bold">Laboratório Central - Quarentena Nível Épsilon</span></div><div class="flex flex-col space-y-1.5 font-telemetry-sm text-telemetry-sm"><div class="flex items-center justify-between p-2 rounded bg-surface-container/60 border border-emerald-400/30"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-emerald-400 text-[18px]">ac_unit</span><div class="flex flex-col min-w-0"><span class="font-code-id text-body-sm text-on-surface font-semibold">Frasco #ATM-01: Gás Rarefeito Mesosférico</span><span class="text-on-surface-variant text-[10px]">Pureza 99.9% • Estável</span></div></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold">100% ARMAZENADO (170K)</span></div><div class="flex items-center justify-between p-2 rounded bg-surface-container/60 border border-emerald-400/30"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-emerald-400 text-[18px]">ac_unit</span><div class="flex flex-col min-w-0"><span class="font-code-id text-body-sm text-on-surface font-semibold">Frasco #ATM-02: Partículas de Aerossol Ionizado</span><span class="text-on-surface-variant text-[10px]">Quarentena concluída sem contaminação</span></div></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold">100% ARMAZENADO (170K)</span></div><div class="flex items-center justify-between p-2 rounded bg-surface-container/60 border border-emerald-400/30"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-emerald-400 text-[18px]">ac_unit</span><div class="flex flex-col min-w-0"><span class="font-code-id text-body-sm text-on-surface font-semibold">Frasco #ATM-03: Vapor Condensado Estratosférico</span><span class="text-on-surface-variant text-[10px]">Controle criogênico ininterrupto</span></div></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold">100% ARMAZENADO (170K)</span></div><div class="flex items-center justify-between p-2 rounded bg-surface-container/60 border border-emerald-400/30"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-emerald-400 text-[18px]">ac_unit</span><div class="flex flex-col min-w-0"><span class="font-code-id text-body-sm text-on-surface font-semibold">Frasco #ATM-04: Traços de Ozônio Terrestre Alto</span><span class="text-on-surface-variant text-[10px]">Assinatura espectral validada</span></div></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold">100% ARMAZENADO (170K)</span></div><div class="flex items-center justify-between p-2 rounded bg-surface-container/60 border border-emerald-400/30"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-emerald-400 text-[18px]">ac_unit</span><div class="flex flex-col min-w-0"><span class="font-code-id text-body-sm text-on-surface font-semibold">Frasco #ATM-05: Amostra Criogênica de Controle</span><span class="text-on-surface-variant text-[10px]">Padrão de referência Nível Épsilon</span></div></div><span class="font-classification-tag text-classification-tag px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-400 font-bold">100% ARMAZENADO (170K)</span></div></div></div><div class="rounded-xl bg-surface-container-lowest p-space-md border border-outline-variant/30 flex flex-col space-y-space-xs shadow-sm"><div class="flex items-center justify-between pb-1 border-b border-outline-variant/20"><span class="font-classification-tag text-classification-tag text-primary-container tracking-wider uppercase font-bold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">military_tech</span> RESUMO DO RELATÓRIO DE SUCESSO OPERACIONAL</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 font-bold">100% EFICIÊNCIA</span></div><div class="grid grid-cols-2 gap-space-xs pt-1"><div class="p-space-xs rounded-lg bg-surface-container flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Duração Total da Missão</span><span class="font-code-id text-body-md text-on-surface font-bold">00:24:18</span></div><div class="p-space-xs rounded-lg bg-surface-container flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Integridade dos Frascos</span><span class="font-code-id text-body-md text-emerald-400 font-bold">100% Sem Danos</span></div><div class="p-space-xs rounded-lg bg-surface-container flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Disrupção / Detecção</span><span class="font-code-id text-body-md text-emerald-400 font-bold">0.0% (Furtividade Absoluta)</span></div><div class="p-space-xs rounded-lg bg-surface-container flex flex-col"><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Recompensa Esquadrão</span><span class="font-code-id text-body-md text-primary-container font-bold">+12.500 CR Creditados</span></div></div><div class="p-space-xs rounded-lg bg-surface-container/60 text-telemetry-sm font-telemetry-sm flex items-center gap-1.5 text-emerald-400"><span class="material-symbols-outlined text-[16px]">check_circle</span><span>Conformidade com protocolos GSA: 100% validada pela Torre de Comando.</span></div></div><div class="rounded-xl bg-surface-container-lowest p-space-md border border-outline-variant/30 flex flex-col space-y-space-xs shadow-sm"><div class="flex items-center justify-between pb-1 border-b border-outline-variant/20"><span class="font-classification-tag text-classification-tag text-primary-container tracking-wider uppercase font-bold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">groups</span> TRIPULAÇÃO A BORDO • ESQ. ÔMEGA-1</span><span class="font-telemetry-sm text-telemetry-sm text-emerald-400">STATUS ATUALIZADO</span></div><div class="flex flex-col space-y-1.5 pt-1"><div class="flex items-center justify-between p-1.5 rounded bg-surface-container/60"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container font-code-id font-bold text-body-sm">KV</div><div class="flex flex-col"><span class="font-code-id text-body-sm text-on-surface font-semibold">Cmdr. Kaelen Vex</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Piloto Chefe</span></div></div><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 text-right">Motores desativados / Relatório Assinado</span></div><div class="flex items-center justify-between p-1.5 rounded bg-surface-container/60"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary font-code-id font-bold text-body-sm">TZ</div><div class="flex flex-col"><span class="font-code-id text-body-sm text-on-surface font-semibold">Ten. Zylar</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Eng. Atmosférico</span></div></div><span class="font-telemetry-sm text-telemetry-sm text-secondary text-right">Baia 07 despressurizada / Modo Repouso</span></div><div class="flex items-center justify-between p-1.5 rounded bg-surface-container/60"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-emerald-400 font-code-id font-bold text-body-sm">EP</div><div class="flex flex-col"><span class="font-code-id text-body-sm text-on-surface font-semibold">Estagiário Pip</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">Operador Criogênico</span></div></div><span class="font-telemetry-sm text-telemetry-sm text-emerald-400 text-right">5 Frascos transferidos e protocolados no Lab</span></div></div></div></div>
+
+<!-- Rodapé de Ações do Relatório -->
+<div class="p-space-md border-t border-outline-variant/40 bg-surface-container-lowest flex flex-col space-y-space-xs"><button class="w-full h-12 bg-primary-container text-on-primary-container font-headline-sm text-body-md font-bold rounded-xl flex items-center justify-center gap-space-xs shadow-[0_0_16px_rgba(0,229,255,0.35)] active:scale-[0.98] transition-all hover:shadow-[0_0_20px_rgba(0,229,255,0.45)]" onclick="showHUDToast('Missão #MIS-8025 arquivada com sucesso no Registro Central GSA.'); closeDiscoveryDrawer();"><span class="material-symbols-outlined text-[20px]">archive</span><span>Arquivar Relatório da Missão #MIS-8025</span></button><button class="w-full h-10 bg-surface-container-high text-emerald-400 hover:text-emerald-300 border border-emerald-400/30 hover:border-emerald-400 font-headline-sm text-telemetry-sm font-semibold rounded-xl flex items-center justify-center gap-1 active:scale-[0.98] transition-all" onclick="showHUDToast('Recibo #TX-8025-LAB: 5 frascos criogênicos sob quarentena Épsilon.');"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Ver Recibo do Laboratório (#TX-8025-LAB)</span></button><button class="w-full h-9 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1 font-telemetry-sm text-telemetry-sm transition-colors border border-outline-variant/20" onclick="closeDiscoveryDrawer()"><span class="material-symbols-outlined text-[16px]">arrow_back</span><span>Voltar à Visão Geral de Missões</span></button></div></aside></div>
+<!-- HUD Toast Feedback Component -->
+<div class="fixed bottom-24 left-4 right-4 z-50 bg-surface-container-high rounded-xl p-space-sm shadow-xl flex items-center gap-space-sm transform translate-y-32 transition-transform duration-300" id="toast-hud">
+<span class="material-symbols-outlined text-primary-container text-[22px]">satellite_alt</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface flex-1" id="toast-text">Transmissão recebida</span>
+</div>
+<script>
+    function openDiscoveryDrawer(id, type, status, vessel, squad, auth) {
+      document.getElementById('drawer-mission-id').innerText = '#' + id;
+      document.getElementById('drawer-mission-type').innerText = type;
+      document.getElementById('drawer-mission-status').innerText = status;
+      document.getElementById('drawer-vessel-name').innerText = vessel;
+      document.getElementById('drawer-squad-name').innerText = squad;
+      document.getElementById('drawer-auth-badge').innerText = auth;
+
+      const drawer = document.getElementById('discovery-drawer');
+      drawer.classList.remove('hidden');
+      drawer.classList.add('flex');
+    }
+
+    function closeDiscoveryDrawer() {
+      const drawer = document.getElementById('discovery-drawer');
+      drawer.classList.add('hidden');
+      drawer.classList.remove('flex');
+    }
+
+    function showHUDToast(msg) {
+      const toast = document.getElementById('toast-hud');
+      const text = document.getElementById('toast-text');
+      text.innerText = msg;
+      toast.classList.remove('translate-y-32');
+      toast.classList.add('translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-32');
+        toast.classList.remove('translate-y-0');
+      }, 3200);
+    }
+
+    function triggerTelemetryAlert(missionId) {
+      showHUDToast('Coordenadas de ' + missionId + ' sincronizadas na órbita terrestre.');
+    }
+
+    function triggerQuickInspect(data) {
+      showHUDToast(data);
+    }
+
+    // Filter switching interaction
+    const filterPills = document.querySelectorAll('.filter-pill');
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', function() {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary-container');
+          p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        this.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        this.classList.add('bg-primary-container', 'text-on-primary-container');
+        showHUDToast('Filtro operacional atualizado.');
+      });
+    });
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-40 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary-container"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-classification-tag text-classification-tag">Painel</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-colors text-primary-container" data-path="missoes" href="#"><span class="material-symbols-outlined text-[22px]">radar</span><span class="font-classification-tag text-classification-tag">Missões</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="equipes" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-classification-tag text-classification-tag">Equipes</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="naves" href="#"><span class="material-symbols-outlined text-[22px]">rocket</span><span class="font-classification-tag text-classification-tag">Naves</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="solicitacoes-de-cancelamento" href="#"><span class="material-symbols-outlined text-[22px]">cancel_presentation</span><span class="font-classification-tag text-classification-tag">Cancelados</span></a></div></nav>
+
+</body></html>
