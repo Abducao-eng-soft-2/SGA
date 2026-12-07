@@ -1,6 +1,6 @@
 # SGA
 
-Membros do Projeto: Marcus André, Juliano Martins, Juan Olavio, Matheus Macário, Matheus Franqueira e Pedro Augusto
+Membros do Projeto: Marcus André, Juliano Martins, Juan Olivio, Matheus Macário, Matheus Franqueira e Pedro Augusto
 
 # 👽 ABUZ.AI GSA — Sistema de Gestão de Abduções
 
